@@ -21,7 +21,7 @@ python3 -m http.server 8000
 
 ## Estrutura
 
-- `index.html`: app completo (HTML + CSS + JS, sem dependências)
+- `index.html`, `style.css`, `foods.js`, `app.js`: o app (sem dependências)
 - `sw.js`: cache offline
 - `manifest.webmanifest` e `icons/`: instalação como app
 
