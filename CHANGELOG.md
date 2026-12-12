@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.2
+- Ícone de configurações trocado por uma engrenagem.
+
 ## 1.3.1
 - Nome do desenvolvedor: Josuel Barbosa.
 
