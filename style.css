@@ -60,3 +60,6 @@ button{transition:background .15s,transform .1s,border-color .15s}button:active{
 svg.ch polyline{stroke:var(--ac)}svg.ch circle{fill:var(--ac)}
 nav{background:var(--cd)}nav button.on{font-weight:600}
 a{text-decoration:underline;text-underline-offset:3px}
+
+.mono{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:700;background:var(--ac);color:var(--on);flex:none}
+.lnk{display:flex;align-items:center;justify-content:center;min-height:46px;padding:10px;border:1px solid var(--ln);border-radius:12px;background:var(--fd);color:var(--tx);text-decoration:none;font-weight:600;text-align:center;font-size:14px;transition:border-color .15s}.lnk:hover{border-color:var(--ac)}
