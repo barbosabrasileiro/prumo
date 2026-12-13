@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.2.1
+- Atualização mais confiável: o service worker ignora o cache HTTP do navegador, o app verifica a versão publicada ao abrir e ao voltar para o primeiro plano, e mostra o aviso "Atualizar" mesmo quando o service worker antigo está preso. "Verificar atualização" em Sobre usa o mesmo caminho.
+
 ## 2.2.0
 - Primeiro uso: o perfil agora começa vazio. Um assistente em tela cheia (5 passos, com validação na própria tela) calcula calorias, macros e água; ao concluir, um tutorial guiado mostra as telas principais. "Rever tutorial" fica em Configurações e Sobre.
 - Quem já usava o app mantém os dados. Aparelhos sem uso real (só os valores de exemplo antigos) passam pelo assistente.
