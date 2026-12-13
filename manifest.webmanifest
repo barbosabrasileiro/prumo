@@ -1,13 +1,13 @@
 {
-  "name": "Prumo: a jornada do herói",
+  "name": "Prumo // protocolo corpo",
   "short_name": "Prumo",
   "description": "Diário de alimentação, treino e peso. Offline e privado.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0f1024",
-  "theme_color": "#0f1024",
+  "background_color": "#07060d",
+  "theme_color": "#07060d",
   "lang": "pt-BR",
   "icons": [
     {

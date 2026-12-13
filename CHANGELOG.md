@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0
+- Nova identidade cyberpunk anos 90: preto profundo, ciano e magenta, tipografia de terminal, painéis com cantos recortados e barras segmentadas. Tema claro em papel térmico.
+- Diagrama do corpo redesenhado: silhueta com curvas, mãos e pés, órgãos e músculos mais fiéis, rótulos de scan e cores de status neon. Tocar numa parte atualiza só o diagrama e o detalhe, sem recarregar a tela.
+- Mais leve: removidas as pétalas animadas em tela cheia, o desfoque do cabeçalho, o fundo fixo e as animações que rodavam a cada toque. Cálculos do dia passam a ser reaproveitados dentro da mesma tela, o backup automático é adiado e a troca de emojis por ícones roda uma vez por quadro.
+- Textos do painel trocados do tema RPG oriental para o tema de operador (patentes, setores, alertas do sistema). Seus dados e o XP continuam os mesmos.
+
 ## 2.0.0
 - Rebranding RPG: herói com avatar, classe e nível, atributos (HP, FOR, VIG, MEN, SAB, ENE), Sensei com avisos e dicas, missões diárias e semanais, baú do dia, mapa da jornada e chefe da meta de peso.
 - Novas missões de hábitos (sono, leitura, tela, sem álcool, sem fumo) que também rendem XP.
