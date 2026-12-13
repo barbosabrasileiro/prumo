@@ -41,6 +41,7 @@ Ele junta **o que você come, como você treina e como seu peso responde** em um
 |---|---|
 | 🍽️ **Alimentação** | Base com mais de 130 alimentos brasileiros, porções caseiras, alimentos próprios, importação por CSV, atalhos de refeição e cópia de refeições de outros dias. Macros e fibras do dia em tempo real. |
 | 🏋️ **Treino** | Musculação com séries e cargas, corrida e caminhada com distância e pace, plano semanal e evolução por exercício (1RM estimado e volume). |
+| 🫀 **Corpo vivo** | Diagrama do corpo com cérebro, coração, pulmões, fígado, rins, intestino e seis grupos musculares que mudam de cor conforme treino, sono, leitura, tela, bebida e fumo. A silhueta acompanha o seu IMC. |
 | ⚖️ **Peso e medidas** | Média móvel de 7 dias, projeção de chegada à meta, cintura, medidas corporais, gordura corporal estimada e fotos de progresso guardadas só no aparelho. |
 | 🔥 **Balanço energético** | Metabolismo basal, gasto estimado e saldo do dia. O veredito usa a **média dos dias recentes**, não um dia isolado. |
 | 🧭 **Alertas de perfil** | Avisa quando o treino é contado duas vezes ou quando a meta de calorias não cria déficit. |
@@ -232,7 +233,7 @@ sw.js                        cache offline e aviso de atualização
 manifest.webmanifest, icons/ instalação como app
 ```
 
-Ao publicar uma versão nova, atualize `APP_VER` em `app.js`, o `?v=` em `index.html` e a constante `V` e a lista `F` em `sw.js`, e registre a mudança no [CHANGELOG](CHANGELOG.md).
+Para contribuir com código, veja o [guia de contribuição](CONTRIBUTING.md).
 
 ---
 
