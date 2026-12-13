@@ -47,7 +47,8 @@ Ele junta **o que você come, como você treina e como seu peso responde** em um
 | 🧭 **Alertas de perfil** | Avisa quando o treino é contado duas vezes ou quando a meta de calorias não cria déficit. |
 | 🎯 **Assistente de metas** | Define calorias e macros a partir do seu objetivo, com travas de segurança para casos que pedem acompanhamento profissional. |
 | 📈 **Relatórios** | Resumo por período, copiável com um toque, e exportação em CSV. |
-| 🌗 **Dois temas** | Escuro estilo terminal cyberpunk anos 90, claro em papel térmico e tinta. |
+| 🌗 **Dois temas** | Escuro (índigo e ciano) e claro, com o mesmo acento. Segue o tema do aparelho. |
+| 🧭 **Primeiro uso guiado** | Assistente de metas em tela cheia (perfil começa vazio) e tutorial das telas principais. |
 | 📲 **App de verdade** | Instala na tela inicial, funciona offline e avisa quando há versão nova. |
 
 <details>

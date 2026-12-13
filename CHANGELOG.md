@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.0
+- Primeiro uso: o perfil agora começa vazio. Um assistente em tela cheia (5 passos, com validação na própria tela) calcula calorias, macros e água; ao concluir, um tutorial guiado mostra as telas principais. "Rever tutorial" fica em Configurações e Sobre.
+- Quem já usava o app mantém os dados. Aparelhos sem uso real (só os valores de exemplo antigos) passam pelo assistente.
+- Interface mais limpa e coesa: um só acento, cantos arredondados em todo o app, tipografia do sistema (números em mono), sem linhas de varredura e sem textos em caixa-alta. Tema claro com o mesmo acento do escuro.
+- Navegação em 5 abas: Hoje, Dieta, Treino, Corpo e Progresso (Peso + Relatórios). A aba Hoje ficou enxuta (anel de calorias, macros, água, peso); Jornada e Análise ficam a um toque.
+- Diálogos próprios no lugar de alert, confirm e prompt do navegador. Janelas fecham tocando fora ou com Esc.
+- Campos de texto com 16 px (evita o zoom automático no iPhone) e foco visível para teclado.
+- Gráficos usam as cores do tema; textos antigos ("Eclipse Fit", "operador") removidos.
+
 ## 2.1.0
 - Nova identidade cyberpunk anos 90: preto profundo, ciano e magenta, tipografia de terminal, painéis com cantos recortados e barras segmentadas. Tema claro em papel térmico.
 - Diagrama do corpo redesenhado: silhueta com curvas, mãos e pés, órgãos e músculos mais fiéis, rótulos de scan e cores de status neon. Tocar numa parte atualiza só o diagrama e o detalhe, sem recarregar a tela.
