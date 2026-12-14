@@ -39,7 +39,7 @@ Ele junta **o que você come, como você treina e como seu peso responde** em um
 
 |   |   |
 |---|---|
-| 🍽️ **Alimentação** | Base com mais de 130 alimentos brasileiros, porções caseiras, alimentos próprios, importação por CSV, atalhos de refeição e cópia de refeições de outros dias. Macros e fibras do dia em tempo real. |
+| 🍽️ **Alimentação** | Base com mais de 450 alimentos brasileiros (pratos do dia a dia, purês, lanches, suplementos e itens de dieta), porções caseiras, alimentos próprios, importação por CSV, atalhos de refeição e cópia de refeições de outros dias. Macros e fibras do dia em tempo real. |
 | 🏋️ **Treino** | Musculação com séries e cargas, corrida e caminhada com distância e pace, plano semanal e evolução por exercício (1RM estimado e volume). |
 | 🫀 **Corpo vivo** | Diagrama do corpo com cérebro, coração, pulmões, fígado, rins, intestino e seis grupos musculares que mudam de cor conforme treino, sono, leitura, tela, bebida e fumo. A silhueta acompanha o seu IMC. |
 | ⚖️ **Peso e medidas** | Média móvel de 7 dias, projeção de chegada à meta, cintura, medidas corporais, gordura corporal estimada e fotos de progresso guardadas só no aparelho. |
@@ -228,7 +228,7 @@ python3 -m http.server 8000
 ```
 index.html                   estrutura
 style.css                    temas e componentes
-foods.js                     base de alimentos
+foods.js, foods2.js          base de alimentos (foods2 = banco ampliado, IDs y0…)
 app.js                       lógica e telas
 sw.js                        cache offline e aviso de atualização
 manifest.webmanifest, icons/ instalação como app

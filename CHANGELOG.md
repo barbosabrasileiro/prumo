@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.4.0
+- Tela Hoje: o número do anel de calorias reduz conforme o tamanho e o rótulo quebra linha, sem passar do anel.
+- Missões do dia: "Água na meta" leva ao cartão de água em Hoje; "Mexer o corpo" abre o registro de exercício em Treino.
+- "Cache do dia" virou "Baú do dia".
+- Progressão: o Boss Inércia agora mostra o caminho completo (peso inicial, meta, porcentagem) e marcos de 25%, 50%, 75% e 100%. O boss é a meta de peso inteira, não uma etapa.
+- Musculação: com séries registradas, o gasto usa a carga total (kg × repetições) por minuto em relação ao seu peso para ajustar o MET (3 a 7). Sem séries, vale o esforço escolhido. A sessão mostra "(por carga)".
+- Novas atividades: tênis de mesa (ping-pong), tênis, padel, vôlei, basquete e dança.
+- Backup completo: o JSON agora inclui identificação (nome, versão, data) e as fotos de progresso, e restaura tudo. O CSV do diário passou a trazer nome, macros, sono, tela, leitura, álcool e cigarros; o de peso também leva o nome. Corrigido o CSV de alimentos, que usava vírgula decimal sem aspas.
+- Calendário: tocar na data do topo abre o mês com cada dia colorido (bom, regular, ruim ou sem registro). Tocar em um dia abre esse dia.
+
+## 2.3.0
+- Base de alimentos ampliada de ~190 para mais de 450 itens (novo `foods2.js`): purês (batata, batata-doce, mandioca, abóbora), batata assada/rústica, tapiocas e crepioca, arroz refogado e à grega, quinoa, lasanha, feijoada, feijão tropeiro, strogonoff, cortes bovinos e suínos, peixes, lanches e salgados, pizzas, sopas, mais frutas, verduras e legumes, sucos e bebidas, molhos, doces, farinhas e sementes.
+- Itens de dieta e treino: whey isolado, caseína, albumina, proteína vegetal, colágeno, creatina, maltodextrina, barra de proteína, tofu, proteína de soja texturizada, leites vegetais, skyr, adoçantes, cacau 100%, farelo de aveia, chia, linhaça.
+- Mais apelidos de busca (ex.: "pure", "aipim", "macaxeira", "miojo", "hot dog"). Os IDs dos alimentos antigos não mudaram, então favoritos e ajustes continuam valendo.
+- Valores são aproximados (base TACO/TBCA e rótulos comuns). Você pode editar qualquer alimento e marcar como conferido.
+
 ## 2.2.1
 - Atualização mais confiável: o service worker ignora o cache HTTP do navegador, o app verifica a versão publicada ao abrir e ao voltar para o primeiro plano, e mostra o aviso "Atualizar" mesmo quando o service worker antigo está preso. "Verificar atualização" em Sobre usa o mesmo caminho.
 
