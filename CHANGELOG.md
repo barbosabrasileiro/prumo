@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.5.0
+- Assistente de primeiro uso pergunta o nome (opcional), que vai no backup e nos CSVs.
+- Check-in semanal: compara a tendência real do peso (últimos 21 dias) com a esperada pela meta e sugere ajustar as calorias em até 200 kcal, com limite mínimo seguro. Só aparece com 4 ou mais dias de refeições registradas e sempre pede confirmação.
+- Busca de alimentos mostra as calorias por porção ("1 unidade ≈ 120 kcal") e a medida padrão passa a ser a unidade natural do alimento, não 100 g.
+- Avisos de Hoje ficam num único cartão recolhível, agora com lembretes dentro do app: água atrasada, pesagem há 7 dias ou mais e backup (com botão de compartilhar). Não são notificações do sistema: um app sem servidor não consegue enviá-las com o app fechado.
+- Jornada com linguagem mais clara (Vitalidade, Força, Vigor, Mente, Sabedoria, Energia; "Avisos do dia"; "Dica do dia"); removido o "Recruta · Recruta" repetido.
+- Gráficos com datas nas pontas, valor ao tocar e aviso quando há poucos pontos.
+- Calendário mostra os motivos da cor ao tocar num dia, com botão para abrir o dia.
+- Configurações: "Revisar alimentos" lista os mais usados que ainda não foram conferidos.
+- Backup com número de esquema; avisa ao restaurar um arquivo de versão mais nova.
+- Atalhos no ícone do app (Registrar refeição, Registrar peso, Anotar água); a cor da barra de status acompanha o tema; título e nome do app sem o "//".
+- Acessibilidade: itens clicáveis que não eram botões agora recebem foco e respondem a Enter e Espaço.
+- Código: 63 estilos inline repetidos viraram classes utilitárias; teste de fumaça em `tests/smoke.js` (puppeteer) e workflow opcional em `.github/workflows/smoke.yml`.
+
 ## 2.4.0
 - Tela Hoje: o número do anel de calorias reduz conforme o tamanho e o rótulo quebra linha, sem passar do anel.
 - Missões do dia: "Água na meta" leva ao cartão de água em Hoje; "Mexer o corpo" abre o registro de exercício em Treino.

@@ -132,6 +132,9 @@ svg.ch polyline{stroke:var(--ac)}svg.ch circle{fill:var(--ac)}svg.ch text{fill:v
 .gmd>summary::after{content:"+";color:var(--ac)}.gmd[open]>summary::after{content:"−"}.gmd>summary::-webkit-details-marker{display:none}
 .gmd .card{margin:0;border:0;border-top:1px solid var(--ln);border-radius:0}
 
+.avs>summary .pill{margin-left:8px;background:color-mix(in srgb,var(--yl) 22%,var(--fd));color:var(--tx)}
+.avs .avb{padding:0 12px 12px}.avs .al{margin:8px 0 0}
+svg.ch .tip{fill:var(--tx);font-weight:600}
 /* assistente de primeiro uso */
 #ow{position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;background-image:radial-gradient(120% 360px at 50% 0,color-mix(in srgb,var(--ac) 12%,transparent),transparent)}
 .ow-in{max-width:560px;margin:auto;min-height:100%;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 12px) 20px 0}
@@ -198,7 +201,7 @@ svg.ch polyline{stroke:var(--ac)}svg.ch circle{fill:var(--ac)}svg.ch text{fill:v
 .lvb{position:absolute;right:0;bottom:0;min-width:26px;height:22px;padding:0 6px;display:grid;place-items:center;border-radius:10px 0 0 0;background:var(--pk);color:#fff;font:800 12px var(--fm)}
 .hn{font:750 22px/1.2 var(--fx);cursor:pointer}
 .stg{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:18px}
-.stt{display:grid;grid-template-columns:34px 1fr 26px;align-items:center;gap:8px;font:12px var(--fm)}.stt span{color:var(--mu);font-weight:700}.stt .bar{height:6px;margin:0}.stt b{text-align:right}
+.stt{display:grid;grid-template-columns:76px 1fr 28px;align-items:center;gap:8px;font:12px var(--fx)}.stt span{color:var(--mu);font-weight:600}.stt b{font-family:var(--fm)}.stt .bar{height:6px;margin:0}.stt b{text-align:right}
 .sm{padding:10px 12px;margin-top:8px;border-left:3px solid var(--mu);background:var(--fd);border-radius:var(--r2);font-size:14px}.sm.good{border-color:var(--gr)}.sm.bad{border-color:var(--rd)}.sm.tip{border-color:var(--ac)}
 .fox{width:30px;height:30px;flex:none;color:var(--ac)}
 .xp{font:700 12px var(--fm);color:var(--ac);margin-left:auto;white-space:nowrap}
@@ -211,3 +214,15 @@ svg.ch polyline{stroke:var(--ac)}svg.ch circle{fill:var(--ac)}svg.ch text{fill:v
 .ln2{flex:1;height:2px;background:var(--ln)}
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* utilitários gerados a partir de estilos inline repetidos (!important mantém a precedência que o inline tinha) */
+.u1{width:100%!important;margin-top:8px!important}
+.u2{margin-top:8px!important}
+.u3{margin-top:10px!important}
+.u4{margin:12px 0 0!important}
+.u5{margin:0!important}
+.u6{margin:10px 0 0!important}
+.u7{margin-top:12px!important}
+.u8{width:100%!important}
+.u9{margin:8px 0 0!important}
+.u10{flex:1!important}

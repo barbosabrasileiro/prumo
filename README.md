@@ -229,6 +229,7 @@ python3 -m http.server 8000
 index.html                   estrutura
 style.css                    temas e componentes
 foods.js, foods2.js          base de alimentos (foods2 = banco ampliado, IDs y0…)
+tests/smoke.js               teste de fumaça (puppeteer): cd tests && npm i puppeteer && node smoke.js
 app.js                       lógica e telas
 sw.js                        cache offline e aviso de atualização
 manifest.webmanifest, icons/ instalação como app

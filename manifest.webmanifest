@@ -1,13 +1,13 @@
 {
-  "name": "Prumo // protocolo corpo",
+  "name": "Prumo: dieta, treino e peso",
   "short_name": "Prumo",
   "description": "Diário de alimentação, treino e peso. Offline e privado.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#07060d",
-  "theme_color": "#07060d",
+  "background_color": "#08070f",
+  "theme_color": "#08070f",
   "lang": "pt-BR",
   "icons": [
     {
@@ -25,6 +25,44 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Registrar refeição",
+      "short_name": "Refeição",
+      "url": "./?a=refeicao",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Registrar peso",
+      "short_name": "Peso",
+      "url": "./?a=peso",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Anotar água",
+      "short_name": "Água",
+      "url": "./?a=agua",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
